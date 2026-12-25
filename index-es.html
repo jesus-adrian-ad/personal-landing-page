@@ -23,8 +23,8 @@
     </script>
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="Adrián Alcocer">
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0f1216" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#fafbfd" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#090c12" media="(prefers-color-scheme: dark)">
 
     <!-- Open Graph -->
     <meta property="og:type" content="profile">
@@ -55,11 +55,11 @@
     <!-- Tab Icon -->
     <link rel="icon" href="./assets/icons/yisoft_favicon_64.png" type="image/x-icon">
 
-    <!-- Fonts: Montserrat (títulos) + Inter (texto) -->
+    <!-- Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
     <!-- Styles Refference -->
@@ -166,7 +166,7 @@
 
     <header>
         <nav>
-        <a href="./index-es.html" class="logo">{ Adrián }</a>
+        <a href="./index-es.html" class="logo"><span>{</span> Adrián <span>}</span></a>
         <div class="nav-right">
                 <button class="nav-toggle" type="button" aria-label="Abrir menú de navegación"
                     aria-expanded="false" aria-controls="nav-menu">
@@ -182,10 +182,10 @@
                     </svg>
                 </button>
                 <ul id="nav-menu">
-                    <li><a href="#stack">Stack</a></li>
+                    <li><a href="#about">Sobre mí</a></li>
                     <li><a href="#experience">Experiencia</a></li>
                     <li><a href="#projects">Proyectos</a></li>
-                    <li><a href="#about">Sobre mí</a></li>
+                    <li><a href="#stack">Stack</a></li>
                     <li><a href="#contact">Contacto</a></li>
                 </ul>
                 <a class="lang-switch" href="./" hreflang="en" lang="en"
@@ -220,8 +220,9 @@
     <main id="main" tabindex="-1">
         <section class="hero">
             <div class="hero-text">
+                <p class="location">Monterrey, México</p>
                 <h1>Adrián Alcocer</h1>
-                <p class="hero-role">Desarrollador Backend — Java &amp; C#</p>
+                <p class="hero-role">Desarrollador Backend <span>— Java &amp; C#</span></p>
                 <p class="hero-summary">Construyo APIs REST y GraphQL con integraciones de IA,
                     modernizo servicios legacy y despliego en AWS
                     con Docker y Kubernetes.</p>
@@ -234,7 +235,173 @@
                     <a class="btn" href="mailto:jadriandev10@gmail.com">Correo</a>
                 </div>
             </div>
+            <svg class="architecture" viewBox="0 0 420 386" role="img" aria-label="Arquitectura en tres capas de la API de productos con WebFlux y PostgreSQL">
+                <defs>
+                <pattern id="arch-grid" width="44" height="24" patternUnits="userSpaceOnUse"><path d="M0 12 22 0 44 12 22 24Z" stroke="currentColor" stroke-width=".55" fill="none" opacity=".32"/></pattern>
+                <radialGradient id="arch-fade"><stop offset=".4" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+                <mask id="arch-mask"><rect width="420" height="386" fill="url(#arch-fade)"/></mask>
+                <linearGradient id="arch-side"><stop stop-color="#2757c9"/><stop offset=".5" stop-color="#699bff"/><stop offset=".51" stop-color="#284fac"/><stop offset="1" stop-color="#153a8d"/></linearGradient>
+                <linearGradient id="arch-top" x2=".85" y2="1"><stop stop-color="#a4ceff"/><stop offset=".5" stop-color="#518dff"/><stop offset="1" stop-color="#204bcb"/></linearGradient>
+                <g id="arch-layer" stroke="currentColor" stroke-linejoin="round">
+                <path d="M-109 0V15Q-109 19-103 22L-8 72Q0 76 8 72L103 22Q109 19 109 15V0" fill="var(--plate)"/>
+                <path d="M-104-6 -8-56Q0-60 8-56L104-6Q115 0 104 6L8 56Q0 60-8 56L-104 6Q-115 0-104-6Z" fill="var(--plate)"/>
+                <path d="M-97 16l22 12M-70 31l4 2M-61 36l4 2" stroke-width="2"/>
+                </g>
+                </defs>
+                <rect width="420" height="386" mask="url(#arch-mask)" fill="url(#arch-grid)"/>
+                <g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M15 215L81 179V141L167 94M405 185L338 221V259L230 318M26 245L62 225 164 280M372 117L337 98 276 131"/><path stroke-dasharray="3 5" d="M189 18V360M79 104V270M298 104V270"/></g>
+                <g fill="currentColor"><circle cx="15" cy="215" r="3"/><circle cx="405" cy="185" r="3"/><circle cx="26" cy="245" r="3"/><circle cx="372" cy="117" r="3"/></g>
+                <use href="#arch-layer" x="189" y="251"/>
+                <use href="#arch-layer" x="189" y="183"/>
+                <g transform="translate(189 110)" stroke="#90bdff" stroke-linejoin="round">
+                <path d="M-109 0V15Q-109 19-103 22L-8 72Q0 76 8 72L103 22Q109 19 109 15V0" fill="url(#arch-side)"/>
+                <path d="M-104-6 -8-56Q0-60 8-56L104-6Q115 0 104 6L8 56Q0 60-8 56L-104 6Q-115 0-104-6Z" fill="url(#arch-top)"/>
+                <path d="M-97 16l22 12M-70 31l4 2M-61 36l4 2" stroke="white" stroke-width="2"/>
+                <text transform="matrix(1 .52 -1 .52 0 0)" fill="white" stroke="none" font-family="Consolas,monospace" font-weight="bold" font-size="33" text-anchor="middle" y="10">{ }</text></g>
+                <g fill="none" stroke="currentColor"><path d="M255 82 298 42H326M274 192 315 155H331M249 285 287 321H300"/></g>
+                <g fill="currentColor"><circle cx="255" cy="82" r="3"/><circle cx="274" cy="192" r="3"/><circle cx="249" cy="285" r="3"/></g>
+                <g fill="var(--ink)" font-family="Consolas,monospace" font-size="14"><text x="333" y="46">REST API</text><text x="338" y="159">WebFlux</text><text x="306" y="326">PostgreSQL</text></g>
+            </svg>
         </section>
+
+        <section class="about" id="about">
+            <h2>Sobre mí</h2>
+
+            <div class="about-grid">
+                <div class="about-bio">
+                    <p>Soy desarrollador backend en Monterrey, México. Trabajo en las partes de un
+                        sistema que los usuarios nunca ven: las APIs que hay detrás, los servicios con
+                        los que se comunican y los pipelines que las llevan a producción.</p>
+                    <p>La mayor parte de mi experiencia viene del sector bancario, donde la exactitud y
+                        la trazabilidad importan más que entregar rápido. Quiero seguir creciendo en esa
+                        dirección: diseño de sistemas, arquitectura de servicios y diseño de APIs.</p>
+                </div>
+
+                <aside class="about-facts">
+                    <div class="fact">
+                        <h3>Formación</h3>
+                        <p class="fact-title">Ingeniero Administrador de Sistemas</p>
+                        <p class="fact-meta">Universidad Autónoma de Nuevo León (UANL)</p>
+                        <p class="fact-note">Programa concluido — título en trámite</p>
+                    </div>
+
+                    <div class="fact">
+                        <h3>Idiomas</h3>
+                        <dl class="langs">
+                            <div>
+                                <dt>Español</dt>
+                                <dd>Nativo</dd>
+                            </div>
+                            <div>
+                                <dt>Inglés</dt>
+                                <dd>B2 (competencia profesional de trabajo)</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="experience" id="experience">
+            <h2>Experiencia</h2>
+
+            <article class="job">
+                <header class="job-header">
+                    <h3 class="job-company">Banco BASE — Grupo Financiero Base</h3>
+                    <p class="job-meta">Monterrey, México · Junio 2022 – Actualidad</p>
+                </header>
+
+                <ol class="roles">
+                    <li class="role role-current">
+                        <div class="role-header">
+                            <h4 class="role-title">Desarrollador Backend Jr.</h4>
+                            <p class="role-dates">Oct 2024 – Actualidad</p>
+                        </div>
+                        <ul class="role-points">
+                            <li><strong>Construí APIs REST y GraphQL</strong> en Java y Spring para el flujo de alta (KYC)
+                                de clientes corporativos del banco, donde las áreas legales verifican
+                                accionistas, representantes legales, actas constitutivas y estatutos
+                                sociales antes de aceptar a una empresa como cliente.</li>
+                            <li><strong>Integré un servicio de IA</strong> de terceros que extrae metadatos de documentos
+                                legales corporativos, sustituyendo la captura manual en el proceso de
+                                revisión legal.</li>
+                            <li><strong>Migré la arquitectura de servicios</strong> de SOAP a REST y GraphQL, abarcando los
+                                servicios de consulta de clientes y administración de productos en varias
+                                plataformas del banco.</li>
+                            <li><strong>Me hice cargo del CI/CD de punta a punta</strong> con Jenkins y Nexus, desplegando
+                                en ambientes on-premise. Actualmente trabajo con el equipo de DevSecOps en
+                                Bitbucket Pipelines y AWS ECR, publicando servicios contenerizados en
+                                Kubernetes (EKS).</li>
+                        </ul>
+                    </li>
+
+                    <li class="role">
+                        <div class="role-header">
+                            <h4 class="role-title">Analista de Mesa de Ayuda</h4>
+                            <p class="role-dates">Nov 2022 – Oct 2024</p>
+                        </div>
+                        <ul class="role-points">
+                            <li>Diagnostiqué y resolví incidentes de usuarios finales, presencial y de
+                                forma remota; atendí la clasificación, seguimiento y escalamiento de
+                                tickets. Promovido al equipo de desarrollo backend.</li>
+                        </ul>
+                    </li>
+
+                    <li class="role">
+                        <div class="role-header">
+                            <h4 class="role-title">Practicante de Mesa de Ayuda</h4>
+                            <p class="role-dates">Jun 2022 – Nov 2022</p>
+                        </div>
+                        <ul class="role-points">
+                            <li>Soporte técnico de primer nivel, presencial y remoto, y atención inicial
+                                de tickets.</li>
+                        </ul>
+                    </li>
+                </ol>
+            </article>
+        </section>
+
+        <section class="projects" id="projects">
+            <h2>Proyectos</h2>
+
+            <article class="project">
+                <div class="project-info">
+                    <h3 class="project-title">API Reactiva de Productos</h3>
+                    <p class="project-desc">Una API REST no bloqueante para la administración de
+                        productos, construida con endpoints funcionales de Spring WebFlux y Spring Data
+                        R2DBC sobre PostgreSQL. Toda la cadena — petición, servicio, base de datos — es
+                        reactiva de extremo a extremo.</p>
+                    <p class="project-desc">Levanta su propia base de datos: al arrancar detecta el
+                        <code>docker-compose.yml</code>, inicia el contenedor de PostgreSQL, espera a que
+                        esté sano y se conecta. La API está documentada con OpenAPI 3.1 y se puede
+                        explorar desde Swagger UI.</p>
+
+                    <div class="project-preview">
+                        <ul class="endpoints">
+                            <li><span class="method method-get">GET</span><code>/api/products/</code></li>
+                            <li><span class="method method-get">GET</span><code>/api/products/{id}</code></li>
+                            <li><span class="method method-post">POST</span><code>/api/products</code></li>
+                            <li><span class="method method-put">PUT</span><code>/api/products/{id}</code></li>
+                            <li><span class="method method-delete">DELETE</span><code>/api/products/{id}</code></li>
+                        </ul>
+                    </div>
+
+                    <ul class="chips">
+                        <li class="chip"><img src="./assets/icons/tech/java.svg" alt="" width="20" height="20" loading="lazy" decoding="async">Java</li>
+                        <li class="chip"><img src="./assets/icons/tech/spring.svg" alt="" width="20" height="20" loading="lazy" decoding="async">Spring WebFlux</li>
+                        <li class="chip"><img src="./assets/icons/tech/postgresql.svg" alt="" width="20" height="20" loading="lazy" decoding="async">PostgreSQL</li>
+                        <li class="chip"><img src="./assets/icons/tech/docker.svg" alt="" width="20" height="20" loading="lazy" decoding="async">Docker</li>
+                    </ul>
+                    <p class="chips-extra">R2DBC · MapStruct · OpenAPI 3.1</p>
+
+                    <div class="project-actions">
+                        <a class="btn btn-primary" href="https://github.com/jesus-adrian-ad/crud-spring-webflux"
+                            target="_blank" rel="noopener noreferrer">Ver repositorio</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
         <section class="stack" id="stack">
             <h2>Stack Tecnológico</h2>
 
@@ -293,189 +460,56 @@
                 </div>
             </dl>
         </section>
-        <section class="experience" id="experience">
-            <h2>Experiencia</h2>
 
-            <article class="job">
-                <header class="job-header">
-                    <h3 class="job-company">Banco BASE — Grupo Financiero Base</h3>
-                    <p class="job-meta">Monterrey, México · Junio 2022 – Actualidad</p>
-            </header>
+        <section class="contact" id="contact">
+            <h2>Contacto</h2>
+            <p class="contact-lead">La mejor forma de contactarme es por correo.
+                También estoy en LinkedIn y GitHub.</p>
 
-            <ol class="roles">
-                <li class="role role-current">
-                    <div class="role-header">
-                        <h4 class="role-title">Desarrollador Backend Jr.</h4>
-                        <p class="role-dates">Oct 2024 – Actualidad</p>
-                    </div>
-                    <ul class="role-points">
-                        <li>Construí APIs REST y GraphQL en Java y Spring para el flujo de alta (KYC)
-                            de clientes corporativos del banco, donde las áreas legales verifican
-                            accionistas, representantes legales, actas constitutivas y estatutos
-                            sociales antes de aceptar a una empresa como cliente.</li>
-                        <li>Integré un servicio de IA de terceros que extrae metadatos de documentos
-                            legales corporativos, sustituyendo la captura manual en el proceso de
-                            revisión legal.</li>
-                        <li>Migré la arquitectura de servicios de SOAP a REST y GraphQL, abarcando los
-                            servicios de consulta de clientes y administración de productos en varias
-                            plataformas del banco.</li>
-                        <li>Me hice cargo del CI/CD de punta a punta con Jenkins y Nexus, desplegando
-                            en ambientes on-premise. Actualmente trabajo con el equipo de DevSecOps en
-                            Bitbucket Pipelines y AWS ECR, publicando servicios contenerizados en
-                            Kubernetes (EKS).</li>
-                    </ul>
+            <ul class="contact-list">
+                <li>
+                    <a class="contact-link" href="mailto:jadriandev10@gmail.com">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true" focusable="false">
+                            <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+                            <path d="m3.5 6.5 8.5 6 8.5-6" />
+                        </svg>
+                        <span class="contact-label">Correo</span>
+                        <span class="contact-value">jadriandev10@gmail.com</span>
+                    </a>
                 </li>
-
-                <li class="role">
-                    <div class="role-header">
-                        <h4 class="role-title">Analista de Mesa de Ayuda</h4>
-                        <p class="role-dates">Nov 2022 – Oct 2024</p>
-                    </div>
-                    <ul class="role-points">
-                        <li>Diagnostiqué y resolví incidentes de usuarios finales, presencial y de
-                            forma remota; atendí la clasificación, seguimiento y escalamiento de
-                            tickets. Promovido al equipo de desarrollo backend.</li>
-                    </ul>
+                <li>
+                    <a class="contact-link" href="https://linkedin.com/in/jesus-adrian-alcocer-dnz"
+                        target="_blank" rel="noopener noreferrer">
+                        <svg class="contact-icon" viewBox="0 0 128 128" fill="currentColor"
+                            aria-hidden="true" focusable="false">
+                            <path
+                                d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z" />
+                        </svg>
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">linkedin.com/in/jesus-adrian-alcocer-dnz</span>
+                    </a>
                 </li>
-
-                <li class="role">
-                    <div class="role-header">
-                        <h4 class="role-title">Practicante de Mesa de Ayuda</h4>
-                        <p class="role-dates">Jun 2022 – Nov 2022</p>
-                    </div>
-                    <ul class="role-points">
-                        <li>Soporte técnico de primer nivel, presencial y remoto, y atención inicial
-                            de tickets.</li>
-                    </ul>
+                <li>
+                    <a class="contact-link" href="https://github.com/jesus-adrian-ad"
+                        target="_blank" rel="noopener noreferrer">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"
+                            aria-hidden="true" focusable="false">
+                            <path
+                                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                        </svg>
+                        <span class="contact-label">GitHub</span>
+                        <span class="contact-value">github.com/jesus-adrian-ad</span>
+                    </a>
                 </li>
-            </ol>
-        </article>
-    </section>
-    <section class="projects" id="projects">
-        <h2>Proyectos</h2>
-
-        <article class="project">
-            <div class="project-info">
-                <h3 class="project-title">API Reactiva de Productos</h3>
-                <p class="project-desc">Una API REST no bloqueante para la administración de
-                    productos, construida con endpoints funcionales de Spring WebFlux y Spring Data
-                    R2DBC sobre PostgreSQL. Toda la cadena — petición, servicio, base de datos — es
-                    reactiva de extremo a extremo.</p>
-                <p class="project-desc">Levanta su propia base de datos: al arrancar detecta el
-                    <code>docker-compose.yml</code>, inicia el contenedor de PostgreSQL, espera a que
-                    esté sano y se conecta. La API está documentada con OpenAPI 3.1 y se puede
-                    explorar desde Swagger UI.</p>
-
-                <ul class="chips">
-                    <li class="chip"><img src="./assets/icons/tech/java.svg" alt="" width="20" height="20" loading="lazy" decoding="async">Java</li>
-                    <li class="chip"><img src="./assets/icons/tech/spring.svg" alt="" width="20" height="20" loading="lazy" decoding="async">Spring WebFlux</li>
-                    <li class="chip"><img src="./assets/icons/tech/postgresql.svg" alt="" width="20" height="20" loading="lazy" decoding="async">PostgreSQL</li>
-                    <li class="chip"><img src="./assets/icons/tech/docker.svg" alt="" width="20" height="20" loading="lazy" decoding="async">Docker</li>
-                </ul>
-                <p class="chips-extra">R2DBC · MapStruct · OpenAPI 3.1</p>
-
-                <div class="project-actions">
-                    <a class="btn btn-primary" href="https://github.com/jesus-adrian-ad/crud-spring-webflux"
-                        target="_blank" rel="noopener noreferrer">Ver repositorio</a>
-                </div>
-            </div>
-
-            <div class="project-preview">
-                <ul class="endpoints">
-                    <li><span class="method method-get">GET</span><code>/api/products/</code></li>
-                    <li><span class="method method-get">GET</span><code>/api/products/{id}</code></li>
-                    <li><span class="method method-post">POST</span><code>/api/products</code></li>
-                    <li><span class="method method-put">PUT</span><code>/api/products/{id}</code></li>
-                    <li><span class="method method-delete">DELETE</span><code>/api/products/{id}</code></li>
-                </ul>
-            </div>
-        </article>
-    </section>
-    <section class="about" id="about">
-        <h2>Sobre mí</h2>
-
-        <div class="about-grid">
-            <div class="about-bio">
-                <p>Soy desarrollador backend en Monterrey, México. Trabajo en las partes de un
-                    sistema que los usuarios nunca ven: las APIs que hay detrás, los servicios con
-                    los que se comunican y los pipelines que las llevan a producción.</p>
-                <p>La mayor parte de mi experiencia viene del sector bancario, donde la exactitud y
-                    la trazabilidad importan más que entregar rápido. Quiero seguir creciendo en esa
-                    dirección: diseño de sistemas, arquitectura de servicios y diseño de APIs.</p>
-            </div>
-
-            <aside class="about-facts">
-                <div class="fact">
-                    <h3>Formación</h3>
-                    <p class="fact-title">Ingeniero Administrador de Sistemas</p>
-                    <p class="fact-meta">Universidad Autónoma de Nuevo León (UANL)</p>
-                    <p class="fact-note">Programa concluido — título en trámite</p>
-                </div>
-
-                <div class="fact">
-                    <h3>Idiomas</h3>
-                    <dl class="langs">
-                        <div>
-                            <dt>Español</dt>
-                            <dd>Nativo</dd>
-                        </div>
-                        <div>
-                            <dt>Inglés</dt>
-                            <dd>B2 (competencia profesional de trabajo)</dd>
-                        </div>
-                    </dl>
-                </div>
-            </aside>
-        </div>
-    </section>
-    <section class="contact" id="contact">
-        <h2>Contacto</h2>
-        <p class="contact-lead">La mejor forma de contactarme es por correo.
-            También estoy en LinkedIn y GitHub.</p>
-
-        <ul class="contact-list">
-            <li>
-                <a class="contact-link" href="mailto:jadriandev10@gmail.com">
-                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
-                        aria-hidden="true" focusable="false">
-                        <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
-                        <path d="m3.5 6.5 8.5 6 8.5-6" />
-                    </svg>
-                    <span class="contact-label">Correo</span>
-                    <span class="contact-value">jadriandev10@gmail.com</span>
-                </a>
-            </li>
-            <li>
-                <a class="contact-link" href="https://linkedin.com/in/jesus-adrian-alcocer-dnz"
-                    target="_blank" rel="noopener noreferrer">
-                    <svg class="contact-icon" viewBox="0 0 128 128" fill="currentColor"
-                        aria-hidden="true" focusable="false">
-                        <path
-                            d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z" />
-                    </svg>
-                    <span class="contact-label">LinkedIn</span>
-                    <span class="contact-value">linkedin.com/in/jesus-adrian-alcocer-dnz</span>
-                </a>
-            </li>
-            <li>
-                <a class="contact-link" href="https://github.com/jesus-adrian-ad"
-                    target="_blank" rel="noopener noreferrer">
-                    <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"
-                        aria-hidden="true" focusable="false">
-                        <path
-                            d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
-                    </svg>
-                    <span class="contact-label">GitHub</span>
-                    <span class="contact-value">github.com/jesus-adrian-ad</span>
-                </a>
-            </li>
-        </ul>
-    </section>
+            </ul>
+        </section>
     </main>
 
     <footer>
         <p>&copy; 2026 Adrián Alcocer</p>
+        <a href="#main">Volver arriba ↑</a>
     </footer>
 
     <!-- Sin defer a propósito: debe correr antes del primer pintado. -->

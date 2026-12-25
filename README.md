@@ -28,9 +28,9 @@ comparten el ~78 % de sus líneas, así que **todo cambio de contenido hay que
 hacerlo en los dos**. Haz un diff estructural entre ambos antes de cerrar un
 cambio.
 
-**El CSS es un solo archivo con bloques numerados.** Cada bloque lleva sus
-media queries al final. Los cuatro breakpoints y su razón de ser están
-documentados en la cabecera de `styles.css`.
+**El CSS es un solo archivo con bloques numerados.**
+La navegación cambia a menú móvil hasta los 900 px, en sincronía con
+`main.js`. El bloque 8 reúne los ajustes para pantallas compactas.
 
 **El JavaScript es progressive enhancement de verdad.** La clase `.reveal`
 la añade el script, nunca el HTML: si el JS falla, no se oculta nada. No
